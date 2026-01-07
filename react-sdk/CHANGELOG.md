@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.69.0](https://github.com/tambo-ai/tambo/compare/react-v0.68.0...react-v0.69.0) (2026-01-07)
+
+
+### Features
+
+* **mcp:** Refactor text editor to speed up prompt/resource searching ([#1597](https://github.com/tambo-ai/tambo/issues/1597)) ([8f002c3](https://github.com/tambo-ai/tambo/commit/8f002c3991330e4ad6496ce9291ec99dc49c5464))
+* **react-sdk:** implement toolcall limit per tool ([#1598](https://github.com/tambo-ai/tambo/issues/1598)) ([11b5028](https://github.com/tambo-ai/tambo/commit/11b502833fb20ee688b5e6f888bef31e3440fdcb))
+* **react:** add defaultHeaders prop to TamboClientProvider ([#1191](https://github.com/tambo-ai/tambo/issues/1191)) ([7bc499e](https://github.com/tambo-ai/tambo/commit/7bc499ee44b07967cb65f37fe734f642de55e5e1))
+
+
+### Bug Fixes
+
+* **react-sdk:** improve Zod compatibility and schema test coverage ([#1620](https://github.com/tambo-ai/tambo/issues/1620)) ([10c1f43](https://github.com/tambo-ai/tambo/commit/10c1f4382a9446a64dc7e2ed93b366c488ceece3))
+* **react:** follow up with changes missed in [#1580](https://github.com/tambo-ai/tambo/issues/1580) ([#1602](https://github.com/tambo-ai/tambo/issues/1602)) ([c73c8f8](https://github.com/tambo-ai/tambo/commit/c73c8f8a39caf6e68fbee3efab4b0f19ef0e5c15))
+* refactor ContextAttachmentProvider and allow Interactable selection ([#1588](https://github.com/tambo-ai/tambo/issues/1588)) ([40a6af4](https://github.com/tambo-ai/tambo/commit/40a6af45323e73f1cc400df0665f45793d98de5b))
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @testing-library/react from 16.3.0 to 16.3.1 in the testing group ([#1610](https://github.com/tambo-ai/tambo/issues/1610)) ([f8d30aa](https://github.com/tambo-ai/tambo/commit/f8d30aaf912649b4f49a8431e51b6a67b3f58fe7))
+* **deps-dev:** bump the eslint group with 2 updates ([#1609](https://github.com/tambo-ai/tambo/issues/1609)) ([38959be](https://github.com/tambo-ai/tambo/commit/38959be0ec2e53946a36c120073d644c010466ed))
+* **deps-dev:** bump the eslint group with 3 updates ([#1627](https://github.com/tambo-ai/tambo/issues/1627)) ([78e0425](https://github.com/tambo-ai/tambo/commit/78e042547e090ffa092afc78ade14722d9f5baba))
+* **deps:** bump @modelcontextprotocol/sdk from 1.24.3 to 1.25.1 ([#1643](https://github.com/tambo-ai/tambo/issues/1643)) ([fca2a86](https://github.com/tambo-ai/tambo/commit/fca2a8648ed50cf8cd96f713b4a1ce74ce8e9b12))
+* **deps:** bump @tanstack/react-query from 5.90.10 to 5.90.12 ([#1633](https://github.com/tambo-ai/tambo/issues/1633)) ([3f997f5](https://github.com/tambo-ai/tambo/commit/3f997f5d9b63c2fa9a3a038c1ab29103361fad35))
+* **deps:** Support multiple tools for managing project tool versions ([#1603](https://github.com/tambo-ai/tambo/issues/1603)) ([31a09c3](https://github.com/tambo-ai/tambo/commit/31a09c32a25c440b16a705804a9b2341b0883514))
+* **test:** bump coverage thresholds (2025-12-22) ([#1605](https://github.com/tambo-ai/tambo/issues/1605)) ([37639b3](https://github.com/tambo-ai/tambo/commit/37639b31a43e0027474a9b61f902c0e0fdb1f388))
+* **test:** bump coverage thresholds (2025-12-29) ([#1625](https://github.com/tambo-ai/tambo/issues/1625)) ([63cfdc6](https://github.com/tambo-ai/tambo/commit/63cfdc6ef41a7dc8e917afbff1a303b3734ffcd0))
+
+
+### Tests
+
+* **react-sdk:** improve test coverage with behavioral tests ([#1607](https://github.com/tambo-ai/tambo/issues/1607)) ([9ec425a](https://github.com/tambo-ai/tambo/commit/9ec425a07bfcc4da7d7ef258ca5aeeb6aa8ba06f))
+
 ## [0.68.0](https://github.com/tambo-ai/tambo/compare/react-v0.67.1...react-v0.68.0) (2025-12-18)
 
 
