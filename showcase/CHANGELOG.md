@@ -1,5 +1,31 @@
 # Changelog
 
+## [0.35.0](https://github.com/tambo-ai/tambo/compare/showcase-v0.34.1...showcase-v0.35.0) (2026-01-07)
+
+
+### Features
+
+* **mcp:** Refactor text editor to speed up prompt/resource searching ([#1597](https://github.com/tambo-ai/tambo/issues/1597)) ([8f002c3](https://github.com/tambo-ai/tambo/commit/8f002c3991330e4ad6496ce9291ec99dc49c5464))
+
+
+### Bug Fixes
+
+* add max image uploads and show image error ([#1512](https://github.com/tambo-ai/tambo/issues/1512)) ([5af9a32](https://github.com/tambo-ai/tambo/commit/5af9a329b8518ffb8ba706ccf0ac1823ee1cb2d8))
+* refactor ContextAttachmentProvider and allow Interactable selection ([#1588](https://github.com/tambo-ai/tambo/issues/1588)) ([40a6af4](https://github.com/tambo-ai/tambo/commit/40a6af45323e73f1cc400df0665f45793d98de5b))
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @testing-library/react from 16.3.0 to 16.3.1 in the testing group ([#1610](https://github.com/tambo-ai/tambo/issues/1610)) ([f8d30aa](https://github.com/tambo-ai/tambo/commit/f8d30aaf912649b4f49a8431e51b6a67b3f58fe7))
+* **deps-dev:** bump the eslint group with 2 updates ([#1609](https://github.com/tambo-ai/tambo/issues/1609)) ([38959be](https://github.com/tambo-ai/tambo/commit/38959be0ec2e53946a36c120073d644c010466ed))
+* **deps-dev:** bump the eslint group with 3 updates ([#1627](https://github.com/tambo-ai/tambo/issues/1627)) ([78e0425](https://github.com/tambo-ai/tambo/commit/78e042547e090ffa092afc78ade14722d9f5baba))
+* **deps:** bump framer-motion from 12.23.24 to 12.23.26 ([#1644](https://github.com/tambo-ai/tambo/issues/1644)) ([34cc795](https://github.com/tambo-ai/tambo/commit/34cc795100121f8b1a4469b9a34a3113ba7bd424))
+* **deps:** bump recharts from 3.5.1 to 3.6.0 ([#1642](https://github.com/tambo-ai/tambo/issues/1642)) ([bd84e15](https://github.com/tambo-ai/tambo/commit/bd84e1514bafb7a5e835c4395035228b502898ff))
+* **deps:** bump the small-safe-packages group with 5 updates ([#1614](https://github.com/tambo-ai/tambo/issues/1614)) ([0f9843b](https://github.com/tambo-ai/tambo/commit/0f9843beae591605144054a7b17f1c9ad9830857))
+* **deps:** bump the tiptap group with 8 updates ([#1632](https://github.com/tambo-ai/tambo/issues/1632)) ([7aba2f8](https://github.com/tambo-ai/tambo/commit/7aba2f8859371e72b7ee3aa5443b1fe19bb6b361))
+* **deps:** Support multiple tools for managing project tool versions ([#1603](https://github.com/tambo-ai/tambo/issues/1603)) ([31a09c3](https://github.com/tambo-ai/tambo/commit/31a09c32a25c440b16a705804a9b2341b0883514))
+* **test:** bump coverage thresholds (2025-12-22) ([#1605](https://github.com/tambo-ai/tambo/issues/1605)) ([37639b3](https://github.com/tambo-ai/tambo/commit/37639b31a43e0027474a9b61f902c0e0fdb1f388))
+
 ## [0.34.1](https://github.com/tambo-ai/tambo/compare/showcase-v0.34.0...showcase-v0.34.1) (2025-12-17)
 
 
