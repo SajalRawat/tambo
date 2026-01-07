@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.1](https://github.com/tambo-ai/tambo/compare/create-tambo-app-v0.2.0...create-tambo-app-v0.2.1) (2026-01-07)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump the eslint group with 2 updates ([#1609](https://github.com/tambo-ai/tambo/issues/1609)) ([38959be](https://github.com/tambo-ai/tambo/commit/38959be0ec2e53946a36c120073d644c010466ed))
+* **deps-dev:** bump the eslint group with 3 updates ([#1627](https://github.com/tambo-ai/tambo/issues/1627)) ([78e0425](https://github.com/tambo-ai/tambo/commit/78e042547e090ffa092afc78ade14722d9f5baba))
+* **deps:** Support multiple tools for managing project tool versions ([#1603](https://github.com/tambo-ai/tambo/issues/1603)) ([31a09c3](https://github.com/tambo-ai/tambo/commit/31a09c32a25c440b16a705804a9b2341b0883514))
+
 ## [0.2.0](https://github.com/tambo-ai/tambo/compare/create-tambo-app-v0.1.18...create-tambo-app-v0.2.0) (2025-11-20)
 
 
